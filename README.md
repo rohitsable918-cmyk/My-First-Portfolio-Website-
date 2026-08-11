@@ -563,7 +563,7 @@
             </p>
 
             <p>
-                I completed my internship at
+                I lerning during my internship at
                 <b>Skillzway Technology</b>, where I learned
                 and practiced web development concepts.
             </p>
